@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Telma Silva Nails",
+  "description": "Premium booking and admin management system for Telma Silva Nails",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
